@@ -16,7 +16,8 @@ The repository contains categorized image collections:
 - [**Reptiles**](Reptiles/) — various reptile species across families
 - [**Mammals**](Mammals/) — mammalian species
 - [**Amphibians**](Amphibians/) — amphibian species
-- ...
+- [**Birds**](Birds/) - bird species
+- ... what's next?
 
 ## File Naming Convention
 
@@ -36,6 +37,13 @@ These images are provided under the [Creative Commons Attribution-NonCommercial 
 ## Contributing
 
 If you'd like to contribute additional images to this collection, please open an issue, place a pull request, or contact me.
+
+## Featured Critter
+
+<figure align="center">
+<img src="Birds/Estrildidae_Poephila_acuticauda_hecki.png.png" alt="Poephila" width="300">
+<figcaption>Rhiannon Schembri kindly deposited a series of estrildid finches like this gorgeous long-tailed finch.</figcaption>
+</figure>
 
 ---
 
