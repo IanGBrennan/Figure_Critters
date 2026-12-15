@@ -41,7 +41,7 @@ If you'd like to contribute additional images to this collection, please open an
 ## Featured Critter
 
 <figure align="center">
-<img src="Birds/Estrildidae_Poephila_acuticauda_hecki.png.png" alt="Poephila" width="300">
+<img src="Birds/Estrildidae_Poephila_acuticauda_hecki.png" alt="Poephila" width="300">
 <figcaption>Rhiannon Schembri kindly deposited a series of estrildid finches like this gorgeous long-tailed finch.</figcaption>
 </figure>
 
